@@ -1,4 +1,4 @@
-## Kalóriaszámláló – „Megéri burgert enni?”
+# Kalóriaszámláló – „Megéri burgert enni?”
 
 ## Tanuló
 
